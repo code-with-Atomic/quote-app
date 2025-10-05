@@ -1,18 +1,14 @@
-import { useState } from 'react'
+import { useState } from "react";
 
-
-import './App.css'
-import RandomQuote from './components/RandomQuote/RandomQuote.jsx'
-
+import "./App.css";
+import RandomQuote from "./components/RandomQuote/RandomQuote.jsx";
 
 function App() {
- 
-
   return (
-        <div>
-          <RandomQuote/>
-        </div>
-  )
+    <div>
+      <RandomQuote />
+    </div>
+  );
 }
 
-export default App
+export default App;
